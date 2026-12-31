@@ -1,4 +1,4 @@
-BANK MANAGEMENT SYSTEM PROJECT: - 
+BANK MANAGEMENT SYSTEM PROJECT:
 
 Base on only OOP's Concept.
 - used Array to store Account details.
